@@ -1,6 +1,6 @@
 
 
-const API_URL = "YOUR_RENDER_URL/api/wish";
+const API_URL = "https://newyear-backend-6727.onrender.com";
 
 export const getWish = async () => {
   const response = await fetch(API_URL);
