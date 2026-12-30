@@ -197,22 +197,7 @@ function App() {
             alt="Pink heart fireworks"
           />
 
-          {/* Spring Boot backend message */}
-          <div className="wish-card">
-            <h2>💌 A Special Message For You</h2>
-
-            {backendWish ? (
-              <>
-                <p>{backendWish.message}</p>
-                <h3>{backendWish.from}</h3>
-                <p>{backendWish.secret}</p>
-              </>
-            ) : backendError ? (
-              <p>Unable to load the special message. Please check the backend. ❤️</p>
-            ) : (
-              <p>Loading your special surprise... ❤️</p>
-            )}
-          </div>
+          
 
           
 
